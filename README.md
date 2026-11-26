@@ -1,7 +1,5 @@
 # IR-TP2-Term-Weighting
 
-**IR – Work Session 2: Term Weighting**
-
 ## Project Description
 
 This project implements core term-weighting techniques in Information Retrieval from scratch on a small pre-tokenized corpus of four documents (`D1`–`D4`) using a fixed vocabulary order: `["information", "retrieval", "system", "model"]`. It also includes comparative analyses and verification against `scikit-learn`'s `TfidfVectorizer`, and exports the resulting matrices and comparison tables as CSV files into Google Drive.
@@ -18,7 +16,7 @@ This project implements core term-weighting techniques in Information Retrieval 
 
 ## Technologies Used
 
-* **Python** (standard libraries: `math`, `os`, `collections.Counter`)
+* **Python**
 * **pandas** (`DataFrame` construction, formatting, and CSV export)
 * **scikit-learn** (`TfidfVectorizer` for verification only)
 
@@ -32,8 +30,8 @@ This project implements core term-weighting techniques in Information Retrieval 
 * `build_normalized_tf_matrix(documents, vocabulaire)`: Builds the normalized TF `DataFrame` following the fixed vocabulary order.
 * `find_most_frequent_terms(tf_matrix)`: Returns the highest-frequency term(s) for each document, preserving ties.
 * `compute_df(documents, vocabulaire)`: Counts how many documents contain each vocabulary term at least once.
-* `compute_idf(df, nbr_documents)`: Computes `IDF-1` using $\log_{10}(N / \text{df}(t))$.
-* `compute_idf_smooth(df, nbr_documents)`: Computes `IDF-2` using $\log_{10}(1 + N / \text{df}(t))$.
+* `compute_idf(df, nbr_documents)`: Computes `IDF-1`.
+* `compute_idf_smooth(df, nbr_documents)`: Computes `IDF-2`.
 * `compute_tfidf(tf_matrix, idf)`: Computes `TF-IDF` weights by multiplying term frequencies by IDF values.
 
 ### Verification & Export
