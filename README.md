@@ -2,14 +2,14 @@
 
 ## Project Description
 
-This project implements core term-weighting techniques in Information Retrieval from scratch on a small pre-tokenized corpus of four documents (`D1`–`D4`) using a fixed vocabulary order: `["information", "retrieval", "system", "model"]`. It also includes comparative analyses and verification against `scikit-learn`'s `TfidfVectorizer`, and exports the resulting matrices and comparison tables as CSV files into Google Drive.
+This project implements core term-weighting techniques in Information Retrieval from scratch on a small pre-tokenized corpus of four documents (`D1`–`D4`) using a fixed vocabulary order: `["information", "retrieval", "system", "model"]`. It also includes comparative analyses and verification against `scikit-learn`'s `TfidfVectorizer`.
 
 ## Objectives
 
 * Compute raw term frequency (TF) and build the raw TF matrix.
 * Compute normalized term frequency (TF_norm) and build the normalized TF matrix.
 * Identify the most frequent terms per document.
-* Compute document frequency (DF) and implement both `IDF-1` and `IDF-2`.
+* Compute document frequency (DF) and implement both IDF1 and IDF2.
 * Build and interpret TF-IDF matrices using raw TF and normalized TF with IDF-1.
 * Verify raw term frequencies and inspect differences with scikit-learn's 'TfidfVectorizer'.
 * Export generated matrices to the `results/` directory in Google Drive.
